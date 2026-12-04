@@ -82,3 +82,5 @@ the card as `DCOLYMP/E0689999.BIN` may work. This has not been tried.
 MIT, see [LICENSE](LICENSE). The container code comes from
 [EPM2Mod](https://github.com/cfu288/EPM2Mod). See [NOTICE.md](NOTICE.md) for what the licence
 does not cover.
+
+Separate E-P1 film and ART-filter research is in [ep1-film-research](ep1-film-research/README.md).
